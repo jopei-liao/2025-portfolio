@@ -2,7 +2,7 @@ import { gql } from "@apollo/client";
 
 export const GET_PROJECTS = gql`
 	query GetMyPortfolio {
-		projects {
+		projects(locales: [zh_TW, en]) {
 			id
 			customId
 			slug

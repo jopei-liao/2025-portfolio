@@ -63,7 +63,7 @@ describe("Projects page and Lightbox interaction tests", () => {
 		await waitForLoadingToEnd();
 
 		// Verify that the main projects list title is visible
-		const projectsTitle = await screen.findByText("Projects");
+		const projectsTitle = await screen.findByText("專案展示");
 		expect(projectsTitle).toBeInTheDocument();
 	});
 
