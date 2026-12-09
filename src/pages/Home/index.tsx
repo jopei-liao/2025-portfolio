@@ -28,26 +28,28 @@ const Home = () => {
 			<div className="page-container p-4">
 				<div className="relative scroll-box h-full overflow-y-scroll scrollbar-hidden">
 					<div className="intro-box h-full flex flex-col justify-center align-center py-0 px-4 md:px-6 lg:px-20 text-theme-red font-bold leading-tight">
-						<h1 className="text-5xl mb-12 leading-normal">
-							Hi,
-							<br /> I'm Jopei
+						<h1 className="text-3xl md:text-4xl mb-12 leading-normal">
+							Hi!
+							<br /> 我是Jopei
 						</h1>
 						<h2 className="text-lg md:text-2xl mb-18 md:leading-10">
-							A curiosity-driven <span className="text-theme-blue">Frontend Engineer </span>
-							with 5 years of expertise.
+							七年開發經驗，對技術充滿好奇的
+							<span className="text-theme-blue">前端工程師</span>
 							<br />
-							Enjoys turning static ideas into interactive realities.
+							喜歡把靜態的點子，打造成能實際互動的網頁作品。
 						</h2>
-						<h3 className="text-lg md:text-2xl text-left lg:text-right">Nice to meet you!</h3>
+						<h3 className="text-lg md:text-2xl text-left lg:text-right">很高興認識你!</h3>
 						<Scroll />
 					</div>
 					<div className="info-box flex flex-col justify-center align-center pt-30 px-4 md:px-6 lg:px-20 font-bold leading-tight">
-						<h2 className="text-theme-brown text-2xl mb-18 text-center">About Me</h2>
+						<h2 className="text-theme-brown text-2xl mb-18 text-center">關於我</h2>
 						<p className="text-theme-red md:w-[80%] m-auto mb-60 md:mb-25 leading-normal text-center">
-							I am proficient in React and Vue, specializing in building high-performance SPA and immersive interactive experiences. My expertise lies in bridging the divide between
-							complex backend logic and pixel-perfect UI/UX designs, utilizing Figma to ensure seamless integration.
+							我擅長使用 React 與 Vue 打造順暢的 SPA 網站與互動體驗。將構想轉化為使用者能實際感受並享受的互動體驗，是我作為前端工程師最樂在其中的事情！
+							<br />
+							<br />
+							從串接複雜的 API 邏輯、優化網頁載入效能，到透過 Figma 還原設計稿的互動細節，讓不同裝置上的使用者都能有順手、舒服的瀏覽體驗！
 						</p>
-						<h2 className="text-theme-brown text-2xl mb-18 text-center">Tech Stack</h2>
+						<h2 className="text-theme-brown text-2xl mb-18 text-center">技術棧</h2>
 						<ul className="text-theme-red flex flex-wrap justify-center items-center gap-4 md:w-[80%] m-auto mb-60 md:mb-25">
 							<li className="stack-item border rounded-4xl py-2.5 md:py-1.5 px-4 md:px-3">React</li>
 							<li className="stack-item border rounded-4xl py-2.5 md:py-1.5 px-4 md:px-3">Vue</li>
@@ -66,19 +68,19 @@ const Home = () => {
 							<li className="stack-item border rounded-4xl py-2.5 md:py-1.5 px-4 md:px-3">CI/CD</li>
 							<li className="stack-item border rounded-4xl py-2.5 md:py-1.5 px-4 md:px-3">Git/GitHub</li>
 						</ul>
-						<h2 className="text-theme-brown  text-2xl mb-18 text-center">My Projects</h2>
+						<h2 className="text-theme-brown  text-2xl mb-18 text-center">專案展示</h2>
 						<p className="text-theme-red mb-60 md:mb-25 leading-normal text-center">
-							Explore my work
+							點
 							<Link className="mx-2 underline font-extrabold" to="/projects">
-								HERE
+								這裡
 							</Link>
-							, or hit that button up there! ↗️
+							逛逛我的作品，或直接按上面那顆按鈕也行！ ↗️
 						</p>
 					</div>
 					<div className="social-box h-full  flex flex-col justify-center align-center px-4 md:px-6 lg:px-20 text-theme-brown font-bold leading-tight">
-						<h2 className="text-theme-brown text-2xl mb-18 text-center">Find me on</h2>
+						<h2 className="text-theme-brown text-2xl mb-18 text-center">還可以在這裡找到我</h2>
 						<ul className="flex flex-col justify-center items-center">
-							<li className="">
+							{/* <li className="">
 								<a
 									className="block size-9.5 md:hover:scale-110 md:hover:duration-300 duration-300"
 									href="https://drive.google.com/file/d/13TBDCyRM_vy8e0wKuRwXF1Vt5mCaFEgQ/view?usp=drive_link"
@@ -86,11 +88,11 @@ const Home = () => {
 									rel="noopener noreferrer"
 								>
 									<div className="img">
-										<img src={ic_cv} alt="LinkedIn" />
+										<img src={ic_cv} alt="cv" />
 									</div>
-									<span className="text-[0em] none">LinkedIn</span>
+									<span className="text-[0em] none">cv</span>
 								</a>
-							</li>
+							</li> */}
 							<li className="my-3">
 								<a
 									className="block size-7 md:hover:scale-110 md:hover:duration-300 duration-300"

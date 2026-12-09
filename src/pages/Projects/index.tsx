@@ -42,14 +42,14 @@ const Projects = () => {
 	return (
 		<div className="projects page page-shell">
 			<div className="page-container pt-10 md:pt-13">
-				<h1 className="absolute left-0 top-10 md:top-13 w-full text-2xl md:text-4xl text-theme-red font-bold px-7 md:px-10 bg-white z-10 pointer-events-none">Projects</h1>
+				<h1 className="absolute left-0 top-10 md:top-13 w-full text-2xl md:text-4xl text-theme-red font-bold px-7 md:px-10 bg-white z-10 pointer-events-none">專案展示</h1>
 				<div className="scroll-box h-full px-6 pb-14 pt-15 md:pt-20 md:px-10 md:pb-18 box-border overflow-y-scroll scrollbar-hidden">
 					<div className="projects-list grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 md:gap-10">
 						{/* project list */}
 						{projectsData.map(project => (
 							<div
 								key={project.slug}
-								className="item relative w-full min-h-[300px] box-border rounded-xl shadow-xl overflow-hidden cursor-pointer md:hover:-translate-y-1 md:hover:duration-150 duration-150 "
+								className="item relative w-full min-h-75 box-border rounded-xl shadow-xl overflow-hidden cursor-pointer md:hover:-translate-y-1 md:hover:duration-150 duration-150 "
 								onClick={() => navigate(`/projects/${project.slug}`)}
 							>
 								{project.banner && (
