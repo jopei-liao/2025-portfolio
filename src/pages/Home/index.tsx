@@ -38,16 +38,18 @@ const Home = () => {
 							<br />
 							喜歡把靜態的點子，打造成能實際互動的網頁作品。
 						</h2>
-						<h3 className="text-lg md:text-2xl text-left lg:text-right">很高興認識你!</h3>
 						<Scroll />
 					</div>
 					<div className="info-box flex flex-col justify-center align-center pt-30 px-4 md:px-6 lg:px-20 font-bold leading-tight">
 						<h2 className="text-theme-brown text-2xl mb-18 text-center">關於我</h2>
-						<p className="text-theme-red md:w-[80%] m-auto mb-60 md:mb-25 leading-normal text-center">
-							我擅長使用 React 與 Vue 打造順暢的 SPA 網站與互動體驗。將構想轉化為使用者能實際感受並享受的互動體驗，是我作為前端工程師最樂在其中的事情！
+						<p className="text-theme-red md:w-[80%] m-auto mb-60 md:mb-25 leading-7 text-center">
+							我是一名具備七年以上經驗的網頁前端工程師，重視開發品質與產品商業成果，專注於打造高效能、互動流暢的網頁與電商網站。
 							<br />
+							主力技術為 Vue.js 與 React，擁有豐富的舊系統架構重構經驗，曾主導完整的前後端分離轉型，成功將傳統網站升級為響應式單頁應用程式（SPA）。
 							<br />
-							從串接複雜的 API 邏輯、優化網頁載入效能，到透過 Figma 還原設計稿的互動細節，讓不同裝置上的使用者都能有順手、舒服的瀏覽體驗！
+							擅長為品牌打造高互動性的行銷活動網頁（包含新品上市、品牌宣傳活動等），能將複雜的 UI/UX 設計稿精準還原為結構清晰、語意化的 HTML5 與 CSS3 / Sass 程式碼，
+							兼顧視覺動態細節與樣式可維護性。
+							<br /> 習慣在快節奏的 Agile 敏捷開發團隊中作業，能與設計師、後端工程師及企劃團隊順暢溝通協作，確保專案如期高品質上線。
 						</p>
 						<h2 className="text-theme-brown text-2xl mb-18 text-center">技術棧</h2>
 						<ul className="text-theme-red flex flex-wrap justify-center items-center gap-4 md:w-[80%] m-auto mb-60 md:mb-25">
